@@ -52,7 +52,7 @@ I automate work for businesses and look after the networks they run on.
 
 ## Certifications
 - Huawei HCIA ×8: Security · Cloud Service · Cloud Computing · Datacom · openEuler · openGauss · WLAN · AI
-- Cisco CCNA I, II & III (Introduction to Networks · SRWE · ENSA)
+- Cisco CCNA certification (courses: Introduction to Networks · SRWE · ENSA)
 - Fortinet NSE 1, 2, 3
 - Harvard CS50x
 - Hacking & Pentest Profissional, Solyd
@@ -63,4 +63,5 @@ I automate work for businesses and look after the networks they run on.
 
 ## Contact
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/osamuellmiranda)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/samuellmiranda)
 [![Email](https://img.shields.io/badge/Email-jmiranda.samuel%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jmiranda.samuel@gmail.com)

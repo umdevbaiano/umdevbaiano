@@ -2,6 +2,13 @@
 
 Software Engineer. I started out in networking and telecom, configuring POPs on Huawei and MikroTik gear and monitoring networks with Zabbix and Grafana at internet providers. These days I write software, set up the infrastructure it runs on, and automate whatever can be automated.
 
+## Featured projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**auto-stack-monitor**](https://github.com/umdevbaiano/auto-stack-monitor) | Zabbix 7 + Grafana + Telegram alerts in one command, with a setup wizard, API-driven configuration and a load simulator. | Docker Compose · Zabbix · Grafana · Python · Bash |
+| [**project-maia**](https://github.com/umdevbaiano/project-maia) | AI workspace for law firms: chat grounded in the firm's documents (hybrid RAG), cases, deadlines and document generation. | FastAPI · React · MongoDB · ChromaDB · Gemini · Rust |
+| [**homelab-network**](https://github.com/umdevbaiano/homelab-network) | MikroTik core for a home lab: 4-way PCC load balancing over four WAN links and four isolated VLANs. | RouterOS v7 · PCC · VLANs |
 ## Now
 
 - I founded [Vetta Hub](https://www.vettahub.com.br/), a small software house building software for clients across Latin America and, now, globally. I handle projects end to end: backend in Node.js (TypeScript), Java and Python, frontend in React and Next.js, Docker and deployment.
@@ -49,7 +56,8 @@ Also: Huawei networking gear, Tailwind and CI/CD.
 
 ## Education and certifications
 
-- Technical high school diploma from IFBA. In 2019 I was the programmer (C++ and Arduino) on the IFBA team that won gold in the OnStage category at LARC, the Latin American Robotics Competition, and went on to RoboCup in Sydney.
+- Technical high school diploma from IFBA.
+- Robotics: **gold medal at OBR, the Brazilian Robotics Olympiad, twice** (2019 and 2021; the 2021 edition was held online). Also in 2019, I was the programmer (C++ and Arduino) on the IFBA team that **won gold in the OnStage category at LARC**, the Latin American Robotics Competition, and went on to **RoboCup in Sydney**.
 - Huawei: 8 HCIA certifications, including Security, Datacom, Cloud, WLAN, openEuler and openGauss.
 - Cisco: CCNA track (Introduction to Networks, SRWE and ENSA).
 - Fortinet NSE 1, 2 and 3, MikroTik RouterOS, Harvard CS50x and Professional Pentest (Solyd).

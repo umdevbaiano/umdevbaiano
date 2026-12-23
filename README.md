@@ -28,7 +28,7 @@ I also run paid traffic for clients at Vetta Hub / Sideral ADS. The results are 
 
 ## Now
 
-Most of my time goes to [Vetta Hub](https://www.vettahub.com.br/), the software house I founded. We're 8 people: a Tech Lead with 2 mid-level developers, plus infrastructure, QA, design and administration. Another 3 work in marketing at Trybe. We build software for clients across Latin America and, lately, outside it too. I still work on projects end to end, from the backend in Node.js (TypeScript), Java and Python to the frontend in React and Next.js, Docker and the deploy.
+Most of my time goes to [Vetta Hub](https://vetta-hub.vercel.app), the software house I founded. We're 8 people: a Tech Lead with 2 mid-level developers, plus infrastructure, QA, design and administration. Another 3 work in marketing at Trybe. We build software for clients across Latin America and, lately, outside it too. I still work on projects end to end, from the backend in Node.js (TypeScript), Java and Python to the frontend in React and Next.js, Docker and the deploy.
 
 Outside client work I build AI agent automations, funnels and tracking for digital businesses.
 

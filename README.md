@@ -20,7 +20,8 @@ Products my team builds and runs end to end ([full overview](https://github.com/
 - **Darkgram**: Instagram content, education and growth platform with 4,000+ users.
 - **Darktube**: YouTube posting agent in development and validation, tested by about 20 internal users.
 - **New**: Vexio (self-hosted video platform for VSLs and funnels, in development), A Quebra da Matrix (members area), Central Caverna (Modo Caverna web platform) and the DarkCreator.IA Chrome extension.
-- **Trybe**: our digital marketing vertical in validation; traffic results in the [Trybe section](https://github.com/umdevbaiano/vetta-ecosystem#trybe-traffic-management).
+- **Trybe**: our digital marketing vertical in validation, growing out of the traffic management experience at Vetta Hub / Sideral ADS.
+- **Traffic management**: my paid traffic work for clients at Vetta Hub / Sideral ADS; results in the [traffic section](https://github.com/umdevbaiano/vetta-ecosystem#traffic-management-vetta-hub--sideral-ads).
 
 ## Now
 

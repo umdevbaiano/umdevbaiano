@@ -12,14 +12,15 @@ Software Engineer. I started out in networking and telecom, configuring POPs on 
 
 ## Vetta Hub ecosystem
 
-Products my team builds and runs end to end ([full overview](https://github.com/umdevbaiano/vetta-ecosystem); numbers as of Dec 22, 2026):
+Products my team builds and runs end to end ([full overview](https://github.com/umdevbaiano/vetta-ecosystem); numbers as of Dec 22, 2026). Modo Caverna, Afilia Dark and Darkgram are on the market, DarkSystem runs in production for our own operation, and Darktube is in validation:
 
 - **Modo Caverna app**: 32,000+ registered users and 6,400+ active subscribers. Flutter, TypeScript API, Coolify.
 - **Afilia Dark**: 107 active affiliates. TypeScript, Docker, SQLite, Cloudflare.
 - **DarkSystem**: content operations for 12 social profiles with about 2.5M combined followers.
 - **Darkgram**: Instagram content, education and growth platform with 4,000+ users.
 - **Darktube**: YouTube posting agent in development and validation, tested by about 20 internal users.
-- **Trybe**: a digital marketing vertical in validation. Traffic results for clients so far: R$ 320k invested, more than R$ 1M in revenue, ROAS 11.
+- **New**: Vexio (self-hosted video platform for VSLs and funnels, in development), A Quebra da Matrix (members area), Central Caverna (Modo Caverna web platform) and the DarkCreator.IA Chrome extension.
+- **Trybe**: a digital marketing vertical in validation. Traffic results for clients so far: R$ 320k invested and more than R$ 1M in revenue.
 
 ## Now
 

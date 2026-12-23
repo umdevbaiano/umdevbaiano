@@ -20,11 +20,11 @@ Products my team builds and runs end to end ([full overview](https://github.com/
 - **Darkgram**: Instagram content, education and growth platform with 4,000+ users.
 - **Darktube**: YouTube posting agent in development and validation, tested by about 20 internal users.
 - **New**: Vexio (self-hosted video platform for VSLs and funnels, in development), A Quebra da Matrix (members area), Central Caverna (Modo Caverna web platform) and the DarkCreator.IA Chrome extension.
-- **Trybe**: a digital marketing vertical in validation. Traffic results for clients so far: R$ 320k invested and more than R$ 1M in revenue.
+- **Trybe**: our digital marketing vertical in validation; traffic results in the [Trybe section](https://github.com/umdevbaiano/vetta-ecosystem#trybe-traffic-management).
 
 ## Now
 
-- I founded [Vetta Hub](https://www.vettahub.com.br/), a software house with 3 developers plus me, building software for clients across Latin America and, now, globally. I handle projects end to end: backend in Node.js (TypeScript), Java and Python, frontend in React and Next.js, Docker and deployment.
+- I founded [Vetta Hub](https://www.vettahub.com.br/), a software house with a multidisciplinary team of 8 (engineering led by a Tech Lead with 2 mid-level developers, plus infrastructure, QA, design and administration) and 3 marketing people at Trybe, building software for clients across Latin America and, now, globally. I handle projects end to end: backend in Node.js (TypeScript), Java and Python, frontend in React and Next.js, Docker and deployment.
 - AI agent automation, funnels and tracking for digital businesses.
 - I'm studying law, which is why I care about where information security meets data protection and compliance.
 

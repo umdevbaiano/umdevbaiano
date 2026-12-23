@@ -1,33 +1,38 @@
 # Samuel Miranda
 
-Software Engineer. I started out in networking and telecom, configuring POPs on Huawei and MikroTik gear and monitoring networks with Zabbix and Grafana at internet providers. These days I write software, set up the infrastructure it runs on, and automate whatever can be automated.
+I'm a software engineer from Bahia, Brazil. I came from networking and telecom: at internet providers I configured POPs on Huawei and MikroTik gear and kept an eye on the network through Zabbix and Grafana. Now I write software, set up the servers it runs on, and automate whatever I can.
 
 ## Featured projects
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**auto-stack-monitor**](https://github.com/umdevbaiano/auto-stack-monitor) | Zabbix 7 + Grafana + Telegram alerts in one command, with a setup wizard, API-driven configuration and a load simulator. | Docker Compose · Zabbix · Grafana · Python · Bash |
-| [**project-maia**](https://github.com/umdevbaiano/project-maia) | AI workspace for law firms: chat grounded in the firm's documents (hybrid RAG), cases, deadlines and document generation. | FastAPI · React · MongoDB · ChromaDB · Gemini · Rust |
-| [**homelab-network**](https://github.com/umdevbaiano/homelab-network) | MikroTik core for a home lab: 4-way PCC load balancing over four WAN links and four isolated VLANs. | RouterOS v7 · PCC · VLANs |
+| [auto-stack-monitor](https://github.com/umdevbaiano/auto-stack-monitor) | Zabbix 7, Grafana and Telegram alerts in one command, with a setup wizard, configuration through the Zabbix API and a load simulator. | Docker Compose · Zabbix · Grafana · Python · Bash |
+| [project-maia](https://github.com/umdevbaiano/project-maia) | AI workspace for law firms: chat grounded in the firm's documents (hybrid RAG), cases, deadlines and document generation. | FastAPI · React · MongoDB · ChromaDB · Gemini · Rust |
+| [homelab-network](https://github.com/umdevbaiano/homelab-network) | MikroTik core for a home lab: PCC load balancing over four WAN links and four isolated VLANs. | RouterOS v7 · PCC · VLANs |
 
-## Vetta Hub ecosystem
+## What we build at Vetta Hub
 
-Products my team builds and runs end to end ([full overview](https://github.com/umdevbaiano/vetta-ecosystem); numbers as of Dec 22, 2026). Modo Caverna, Afilia Dark and Darkgram are on the market, DarkSystem runs in production for our own operation, and Darktube is in validation:
+My team builds and runs these products end to end. The [full overview](https://github.com/umdevbaiano/vetta-ecosystem) has the details; numbers are from December 22, 2026.
 
-- **Modo Caverna app**: 32,000+ registered users and 6,400+ active subscribers. Flutter, TypeScript API, Coolify.
-- **Afilia Dark**: 107 active affiliates. TypeScript, Docker, SQLite, Cloudflare.
-- **DarkSystem**: content operations for 12 social profiles with about 2.5M combined followers.
-- **Darkgram**: Instagram content, education and growth platform with 4,000+ users.
-- **Darktube**: YouTube posting agent in development and validation, tested by about 20 internal users.
-- **New**: Vexio (self-hosted video platform for VSLs and funnels, in development), A Quebra da Matrix (members area), Central Caverna (Modo Caverna web platform) and the DarkCreator.IA Chrome extension.
-- **Trybe**: our digital marketing vertical in validation, growing out of the traffic management experience at Vetta Hub / Sideral ADS.
-- **Traffic management**: my paid traffic work for clients at Vetta Hub / Sideral ADS; results in the [traffic section](https://github.com/umdevbaiano/vetta-ecosystem#traffic-management-vetta-hub--sideral-ads).
+| Product | What it is | Numbers | Stage |
+|---|---|---|---|
+| Modo Caverna app | Subscription app of the Modo Caverna program. Flutter, TypeScript API, Coolify. | 32,000+ registered users, 6,400+ active subscribers | On the market |
+| Afilia Dark | Hub for digital-product affiliates. TypeScript, Docker, SQLite, Cloudflare. | 107 active affiliates | On the market |
+| DarkSystem | Content operations for our own creator team | 12 social profiles, about 2.5M combined followers | In production |
+| Darkgram | Instagram content, education and growth platform | 4,000+ users | On the market |
+| Darktube | YouTube posting agent | About 20 internal testers | In development and validation |
+
+Newer work: Vexio, a self-hosted video platform for VSLs and funnels that is still in development, plus A Quebra da Matrix (a members area), Central Caverna (the Modo Caverna web platform) and the DarkCreator.IA Chrome extension.
+
+I also run paid traffic for clients at Vetta Hub / Sideral ADS. The results are in the [traffic section](https://github.com/umdevbaiano/vetta-ecosystem#traffic-management-vetta-hub--sideral-ads). Trybe, our digital marketing vertical, grew out of that work and is still in validation.
 
 ## Now
 
-- I founded [Vetta Hub](https://www.vettahub.com.br/), a software house with a multidisciplinary team of 8 (engineering led by a Tech Lead with 2 mid-level developers, plus infrastructure, QA, design and administration) and 3 marketing people at Trybe, building software for clients across Latin America and, now, globally. I handle projects end to end: backend in Node.js (TypeScript), Java and Python, frontend in React and Next.js, Docker and deployment.
-- AI agent automation, funnels and tracking for digital businesses.
-- I'm studying law, which is why I care about where information security meets data protection and compliance.
+Most of my time goes to [Vetta Hub](https://www.vettahub.com.br/), the software house I founded. We're 8 people: a Tech Lead with 2 mid-level developers, plus infrastructure, QA, design and administration. Another 3 work in marketing at Trybe. We build software for clients across Latin America and, lately, outside it too. I still work on projects end to end, from the backend in Node.js (TypeScript), Java and Python to the frontend in React and Next.js, Docker and the deploy.
+
+Outside client work I build AI agent automations, funnels and tracking for digital businesses.
+
+I'm also studying law. That's why I pay attention to where information security meets data protection and compliance.
 
 ## What I work with
 
